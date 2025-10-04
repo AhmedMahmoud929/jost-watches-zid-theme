@@ -1,0 +1,50 @@
+{% extends 'layout.twig' %}
+
+{% block title %}FAQ - {{ parent() }}{% endblock %}
+
+{% block content %}
+<div class="bg-gray-100 py-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold tracking-wider mb-6">
+                Frequently Asked Questions
+            </h1>
+            <div class="w-24 h-0.5 bg-black mx-auto"></div>
+        </div>
+
+        <div class="space-y-6">
+            {% for faq in faqs %}
+            <div class="bg-white rounded-lg shadow-sm">
+                <button class="w-full text-left p-6 focus:outline-none">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-lg font-semibold">{{ faq.question }}</h3>
+                        <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                </button>
+                <div class="px-6 pb-6">
+                    <p class="text-gray-600">{{ faq.answer }}</p>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Contact Support -->
+        <div class="text-center mt-12">
+            <div class="bg-white rounded-lg shadow-sm p-8">
+                <h2 class="text-2xl font-bold mb-4">Still have questions?</h2>
+                <p class="text-gray-600 mb-6">Our customer service team is here to help you with any questions about our watches.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="tel:+96653388243" class="bg-black text-white px-8 py-4 text-lg tracking-wider hover:bg-gray-800 transition-all duration-300">
+                        Call Us
+                    </a>
+                    <a href="mailto:support@jostwatches.com" class="border border-black text-black px-8 py-4 text-lg tracking-wider hover:bg-black hover:text-white transition-all duration-300">
+                        Email Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

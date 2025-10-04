@@ -1,0 +1,80 @@
+{% extends 'layout.twig' %}
+
+{% block title %}{{ page.title|default('Policy') }} - {{ parent() }}{% endblock %}
+
+{% block content %}
+<div class="bg-gray-100 py-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold tracking-wider mb-6">
+                {{ page.title|default('Terms & Policy') }}
+            </h1>
+            <div class="w-24 h-0.5 bg-black mx-auto"></div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-sm p-8">
+            <div class="prose max-w-none">
+                {% if page.content %}
+                    {{ page.content|raw }}
+                {% else %}
+                    <!-- Default Policy Content -->
+                    <h2>Terms of Service</h2>
+                    <p>Welcome to JOST Watches. By accessing and using our website, you accept and agree to be bound by the terms and provision of this agreement.</p>
+                    
+                    <h3>Product Information</h3>
+                    <p>All product descriptions, images, and specifications are provided for informational purposes. While we strive for accuracy, we reserve the right to correct any errors or omissions.</p>
+                    
+                    <h3>Pricing</h3>
+                    <p>All prices are listed in Saudi Riyals (SR) and are subject to change without notice. Prices include applicable taxes but exclude shipping costs unless otherwise stated.</p>
+                    
+                    <h2>Privacy Policy</h2>
+                    <p>We are committed to protecting your privacy. This privacy policy explains how we collect, use, and safeguard your information when you visit our website.</p>
+                    
+                    <h3>Information We Collect</h3>
+                    <ul>
+                        <li>Personal information (name, email, phone number)</li>
+                        <li>Shipping and billing addresses</li>
+                        <li>Payment information (processed securely through third-party providers)</li>
+                        <li>Website usage data and analytics</li>
+                    </ul>
+                    
+                    <h3>How We Use Your Information</h3>
+                    <ul>
+                        <li>Process and fulfill your orders</li>
+                        <li>Provide customer support</li>
+                        <li>Send order updates and confirmations</li>
+                        <li>Improve our website and services</li>
+                    </ul>
+                    
+                    <h2>Return and Exchange Policy</h2>
+                    <p>We want you to be completely satisfied with your purchase. If you are not satisfied, you may return or exchange your item within 14 days of delivery.</p>
+                    
+                    <h3>Return Conditions</h3>
+                    <ul>
+                        <li>Items must be in original condition with all tags and packaging</li>
+                        <li>Items must not show signs of wear or damage</li>
+                        <li>Returns must be initiated within 14 days of delivery</li>
+                        <li>Custom or personalized items are not eligible for return</li>
+                    </ul>
+                    
+                    <h3>Refund Process</h3>
+                    <p>Once we receive your returned item, we will inspect it and process your refund within 5-7 business days. Refunds will be issued to the original payment method.</p>
+                    
+                    <h2>Warranty Information</h2>
+                    <p>All JOST watches come with a 5-year warranty covering manufacturing defects and movement issues. The warranty does not cover damage caused by misuse, accidents, or normal wear and tear.</p>
+                    
+                    <h2>Contact Information</h2>
+                    <p>If you have any questions about these policies, please contact us:</p>
+                    <ul>
+                        <li>Email: support@jostwatches.com</li>
+                        <li>Phone: +96653388243</li>
+                        <li>Commercial Registration: 1009096706</li>
+                    </ul>
+                    
+                    <p class="text-sm text-gray-600 mt-8">Last updated: January 2025</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

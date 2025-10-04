@@ -1,0 +1,64 @@
+{% extends 'layout.twig' %}
+
+{% block title %}Categories - {{ parent() }}{% endblock %}
+
+{% block content %}
+<div class="bg-gray-100 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold tracking-wider mb-6">
+                Product Categories
+            </h1>
+            <div class="w-24 h-0.5 bg-black mx-auto"></div>
+        </div>
+
+        <!-- Categories Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Luxury Watches Category -->
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                <div class="aspect-[4/3] bg-gray-100">
+                    <img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/6312302f2_JOSTERA4K.png"
+                         alt="Luxury Watches"
+                         class="w-full h-full object-contain p-4">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold tracking-wide mb-2">Luxury Watches</h3>
+                    <p class="text-gray-600 mb-4">Premium timepieces with diamonds and Japanese precision</p>
+                    <a href="/products" 
+                       class="bg-black text-white px-4 py-2 rounded hover:bg-gray-800 transition-colors inline-block">
+                        View Collection
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coming Soon Categories -->
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow opacity-50">
+                <div class="aspect-[4/3] bg-gray-100 flex items-center justify-center">
+                    <span class="text-gray-400 text-lg">Coming Soon</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold tracking-wide mb-2">Men's Collection</h3>
+                    <p class="text-gray-600 mb-4">Exquisite timepieces for gentlemen</p>
+                    <button disabled class="bg-gray-300 text-gray-500 px-4 py-2 rounded cursor-not-allowed">
+                        Coming Soon
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow opacity-50">
+                <div class="aspect-[4/3] bg-gray-100 flex items-center justify-center">
+                    <span class="text-gray-400 text-lg">Coming Soon</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold tracking-wide mb-2">Limited Edition</h3>
+                    <p class="text-gray-600 mb-4">Exclusive and rare timepieces</p>
+                    <button disabled class="bg-gray-300 text-gray-500 px-4 py-2 rounded cursor-not-allowed">
+                        Coming Soon
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

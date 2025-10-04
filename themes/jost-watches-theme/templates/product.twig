@@ -1,0 +1,699 @@
+{% extends 'layout.twig' %}
+
+{% block title %}JOSTERA -
+	{{ parent() }}
+{% endblock %}
+
+{% block content %}
+<div class="bg-gray-100 py-12">
+		<div
+			class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Product Hero -->
+			<div
+				class="grid lg:grid-cols-2 gap-16 mb-20">
+            <!-- Product Images -->
+				<div
+					class="space-y-6">
+					<!-- Main Image Display with Enhanced UI -->
+					<div class="relative group">
+						<div class="aspect-square bg-white rounded-3xl overflow-hidden cursor-pointer shadow-2xl border border-gray-200" onclick="openImagePreview()">
+							<img
+							id="mainImage" src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/6312302f2_JOSTERA4K.png" alt="JOSTERA Watch - High Quality Product Shot" class="w-full h-full object-contain p-6 transition-all duration-500 hover:scale-110 group-hover:brightness-110" style="background: white; display: block; max-width: 100%; max-height: 100%;" onload="console.log('Main image loaded successfully'); this.style.display='block'; this.style.opacity='1';" onerror="console.log('Main image failed to load, trying fallback'); this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjNmNGY2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzY2NjY2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkltYWdlIExvYWRpbmcuLi48L3RleHQ+PC9zdmc+';">
+
+							<!-- Fallback content if image fails to load -->
+							<div class="w-full h-full flex items-center justify-center bg-gray-100 text-gray-500" style="display: none;">
+								<div class="text-center">
+									<svg class="w-16 h-16 mx-auto mb-4 text-gray-400" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+										<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+									</svg>
+									<p class="text-sm">Image Loading...</p>
+								</div>
+                </div>
+                
+							<!-- Zoom Icon Overlay -->
+							<div class="absolute inset-0 bg-transparent group-hover:bg-white group-hover:bg-opacity-5 transition-all duration-300 flex items-center justify-center">
+								<div class="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-white bg-opacity-90 rounded-full p-3 shadow-lg">
+									<svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+										<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+									</svg>
+                    </div>
+                </div>
+						</div>
+
+						<!-- Image Navigation Arrows -->
+						<button onclick="previousImage()" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-80 hover:bg-opacity-100 rounded-full p-2 shadow-lg opacity-0 group-hover:opacity-100 transition-all duration-300">
+							<svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+							</svg>
+						</button>
+
+						<button onclick="nextImage()" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-80 hover:bg-opacity-100 rounded-full p-2 shadow-lg opacity-0 group-hover:opacity-100 transition-all duration-300">
+							<svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+							</svg>
+						</button>
+					</div>
+
+					<!-- Enhanced Thumbnail Gallery -->
+					<div class="flex flex-row gap-3 justify-center">
+						<div class="w-20 h-20 bg-white rounded-2xl overflow-hidden cursor-pointer group relative border-2 border-black shadow-lg flex-shrink-0" onclick="changeMainImage('https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/6312302f2_JOSTERA4K.png', 'JOSTERA Watch - High Quality Product Shot')">
+							<img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/6312302f2_JOSTERA4K.png" alt="JOSTERA Watch - High Quality Product Shot" class="w-full h-full object-contain p-2 group-hover:scale-110 transition-all duration-300" style="background: white;" onerror="this.style.display='none';">
+						</div>
+
+						<div class="w-20 h-20 bg-white rounded-2xl overflow-hidden cursor-pointer group relative border-2 border-transparent hover:border-gray-300 shadow-md hover:shadow-lg transition-all duration-300 flex-shrink-0" onclick="changeMainImage('https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/abbf6dfec_JOSTERADIAL4K.png', 'JOSTERA Watch - Dial View')">
+							<img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/abbf6dfec_JOSTERADIAL4K.png" alt="JOSTERA Watch - Dial View" class="w-full h-full object-contain p-2 group-hover:scale-110 transition-all duration-300" style="background: white;" onerror="this.style.display='none';">
+						</div>
+
+						<div class="w-20 h-20 bg-white rounded-2xl overflow-hidden cursor-pointer group relative border-2 border-transparent hover:border-gray-300 shadow-md hover:shadow-lg transition-all duration-300 flex-shrink-0" onclick="changeMainImage('https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/2e1310550_Gemini_Generated_Image_6et1sb6et1sb6et1.png', 'Model wearing JOSTERA watch')">
+							<img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/2e1310550_Gemini_Generated_Image_6et1sb6et1sb6et1.png" alt="Model wearing JOSTERA watch" class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300" style="background: white;" onerror="this.style.display='none';">
+						</div>
+
+						<div class="w-20 h-20 bg-white rounded-2xl overflow-hidden cursor-pointer group relative border-2 border-transparent hover:border-gray-300 shadow-md hover:shadow-lg transition-all duration-300 flex-shrink-0" onclick="changeMainImage('https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c7c580a68528d105bb1316/ff58486bf_Gemini_Generated_Image_phg9llphg9llphg9.png', 'JOSTERA Watch - Product Shot')">
+							<img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c7c580a68528d105bb1316/ff58486bf_Gemini_Generated_Image_phg9llphg9llphg9.png" alt="JOSTERA Watch - Product Shot" class="w-full h-full object-contain p-1 group-hover:scale-110 transition-all duration-300" style="background: white;" onerror="this.style.display='none';">
+						</div>
+					</div>
+
+            </div>
+
+            <!-- Product Info -->
+            <div class="flex flex-col justify-center">
+                <div class="mb-8">
+                    <h1 class="text-4xl md:text-5xl font-bold tracking-wider mb-4">
+                        JOSTERA
+                    </h1>
+                    <p class="text-gray-600 mb-1 text-lg">JOST + ERA</p>
+                    <p class="text-xl text-gray-700 mb-8">represents a new era of elegance</p>
+
+                    <div class="flex items-center gap-4 mb-8">
+                        <span class="text-3xl font-bold">12,300 SR</span>
+                        <span class="px-3 py-1 border border-gray-300 rounded text-sm">Free Shipping</span>
+                    </div>
+                </div>
+
+                <!-- Size Selection -->
+                <div class="mb-8">
+                    <h3 class="text-lg font-semibold mb-4 tracking-wide">Choose your size</h3>
+                    <div class="flex gap-4">
+                        <div class="text-center">
+								<button id="size-14" class="size-btn w-12 h-12 rounded-full border-2 text-lg font-medium transition-all duration-200 bg-black text-white border-black" data-size="14" onclick="selectSize(14)">
+                                14
+                            </button>
+                            <p class="text-xs text-gray-500 mt-2">in stock</p>
+                        </div>
+                        <div class="text-center">
+								<button id="size-15" class="size-btn w-12 h-12 rounded-full border-2 text-lg font-medium transition-all duration-200 bg-white text-gray-700 border-gray-300 hover:border-gray-400" data-size="15" onclick="selectSize(15)">
+                                15
+                            </button>
+                            <p class="text-xs text-gray-500 mt-2">in stock</p>
+                        </div>
+                        <div class="text-center">
+								<button id="size-16" class="size-btn w-12 h-12 rounded-full border-2 text-lg font-medium transition-all duration-200 bg-white text-gray-700 border-gray-300 hover:border-gray-400" data-size="16" onclick="selectSize(16)">
+                                16
+                            </button>
+                            <p class="text-xs text-gray-500 mt-2">in stock</p>
+                        </div>
+                        <div class="text-center">
+								<button id="size-17" class="size-btn w-12 h-12 rounded-full border-2 text-lg font-medium transition-all duration-200 bg-white text-gray-700 border-gray-300 hover:border-gray-400" data-size="17" onclick="selectSize(17)">
+                                17
+                            </button>
+                            <p class="text-xs text-gray-500 mt-2">in stock</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add to Cart -->
+					<button id="addToCartBtn" class="w-full bg-gray-400 text-white py-4 text-lg tracking-wider transition-all duration-300 mb-8 cursor-not-allowed" disabled onclick="addToCart()">
+                    CHOOSE YOUR SIZE
+                </button>
+
+                <!-- Key Features -->
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="flex items-center gap-3">
+							<svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4"></path>
+                        </svg>
+                        <span class="text-sm text-gray-600">50+ Pure Diamonds</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+							<svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span class="text-sm text-gray-600">Japanese Movement</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+							<svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                        </svg>
+                        <span class="text-sm text-gray-600">5 Year Warranty</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Description -->
+        <div class="mb-20">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-2xl md:text-3xl font-bold tracking-wider mb-6">
+                    A NEW ERA OF SOPHISTICATION
+                </h2>
+                <div class="w-24 h-0.5 bg-black mx-auto mb-8"></div>
+                <p class="text-neutral-400 text-sm font-normal no-underline leading-relaxed">
+                    JOSTERA captures the spirit of a new era blending timeless elegance with forward thinking design Inspired by the word 'Era'.
+                    JOSTERA begins a new chapter in watchmaking defined by vision sophistication and ambition. A bold signature of the future designed to be worn on your wrist
+                </p>
+            </div>
+        </div>
+
+        <!-- Technical Specifications -->
+        <div>
+            <div class="text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold tracking-wider mb-6">
+                    TECHNICAL DATA
+                </h2>
+                <div class="w-24 h-0.5 bg-black mx-auto"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                        <span class="font-medium text-gray-900">Reference:</span>
+                        <span class="text-gray-600 px-5">JW1</span>
+                    </div>
+                    <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                        <span class="font-medium text-gray-900">Gender:</span>
+                        <span class="text-gray-600 px-5">Ladies</span>
+                    </div>
+                    <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                        <span class="font-medium text-gray-900">Case Shape:</span>
+                        <span class="text-gray-600 px-5">Round</span>
+                    </div>
+                    <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                        <span class="font-medium text-gray-900">Case Size:</span>
+                        <span class="text-gray-600 px-5">25 mm</span>
+                    </div>
+                    <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                        <span class="font-medium text-gray-900">Dial Height:</span>
+                        <span class="text-gray-600 px-5">0.4 mm</span>
+                    </div>
+                    <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                        <span class="font-medium text-gray-900">Crown Size:</span>
+                        <span class="text-gray-600 px-5">4.5 mm</span>
+                    </div>
+                    <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                        <span class="font-medium text-gray-900">Diamond Clarity:</span>
+                        <span class="text-gray-600 px-5">SI1 – VS</span>
+                    </div>
+                    <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                        <span class="font-medium text-gray-900">Band Material:</span>
+                        <span class="text-gray-600 px-5">Stainless Steel</span>
+                    </div>
+                    <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                        <span class="font-medium text-gray-900">Movement:</span>
+                        <span class="text-gray-600 px-5">Miyota 2025 (Japanese Quartz)</span>
+                    </div>
+                    <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                        <span class="font-medium text-gray-900">Case Material:</span>
+                        <span class="text-gray-600 px-5">Stainless Steel</span>
+                    </div>
+                </div>
+                <div class="flex justify-center mt-4">
+                    <div class="w-full md:w-1/2 md:pr-2">
+                        <div class="border border-gray-300 rounded-lg p-4 flex items-center justify-between">
+                            <span class="font-medium text-gray-900">Warranty:</span>
+                            <span class="text-gray-600 px-5">5 years</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+			<!-- Enhanced Catalog Section -->
+        <div class="mb-20">
+				<div class="text-center my-8">
+					<h2 class="text-3xl pt-4 pb-2 font-bold md:text-4xl tracking-wider">CATALOG</h2>
+					<div class="w-24 h-0.5 bg-black mx-auto mb-4"></div>
+					<p class="text-gray-600 text-lg">Discover the elegance in every detail</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="group cursor-pointer">
+						<div class="relative aspect-[3/4] bg-gradient-to-br from-gray-50 to-gray-100 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500">
+							<img
+							src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/26927ae0a_Model1.png" alt="JOSTERA Watch - Lifestyle Model" class="w-full h-full object-contain p-6 group-hover:scale-110 transition-all duration-700" loading="lazy">
+
+							<!-- Overlay with title -->
+							<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+							<div class="absolute bottom-6 left-6 right-6 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform translate-y-4 group-hover:translate-y-0">
+								<h3 class="text-lg font-semibold mb-2">Lifestyle</h3>
+								<p class="text-sm text-gray-200">Elegance in motion</p>
+							</div>
+
+							<!-- Hover effect border -->
+							<div class="absolute inset-0 border-2 border-transparent group-hover:border-white group-hover:border-opacity-30 rounded-3xl transition-all duration-500"></div>
+                    </div>
+                </div>
+
+                <div class="group cursor-pointer">
+						<div class="relative aspect-[3/4] bg-gradient-to-br from-gray-50 to-gray-100 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500">
+							<img
+							src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/d0999abf4_Gemini_Generated_Image_bgqz1tbgqz1tbgqz.png" alt="JOSTERA Watch - Detail Shot" class="w-full h-full object-contain p-6 group-hover:scale-110 transition-all duration-700" loading="lazy">
+
+							<!-- Overlay with title -->
+							<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+							<div class="absolute bottom-6 left-6 right-6 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform translate-y-4 group-hover:translate-y-0">
+								<h3 class="text-lg font-semibold mb-2">Craftsmanship</h3>
+								<p class="text-sm text-gray-200">Precision in every detail</p>
+							</div>
+
+							<!-- Hover effect border -->
+							<div class="absolute inset-0 border-2 border-transparent group-hover:border-white group-hover:border-opacity-30 rounded-3xl transition-all duration-500"></div>
+                    </div>
+                </div>
+
+                <div class="group cursor-pointer">
+						<div class="relative aspect-[3/4] bg-gradient-to-br from-gray-50 to-gray-100 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500">
+							<img
+							src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/803e0cbfb___PLAC2.png" alt="JOSTERA Watch - Elegant Portrait" class="w-full h-full object-contain p-6 group-hover:scale-110 transition-all duration-700" loading="lazy">
+
+							<!-- Overlay with title -->
+							<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+							<div class="absolute bottom-6 left-6 right-6 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform translate-y-4 group-hover:translate-y-0">
+								<h3 class="text-lg font-semibold mb-2">Sophistication</h3>
+								<p class="text-sm text-gray-200">Timeless beauty</p>
+							</div>
+
+							<!-- Hover effect border -->
+							<div class="absolute inset-0 border-2 border-transparent group-hover:border-white group-hover:border-opacity-30 rounded-3xl transition-all duration-500"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+	<!-- Enhanced Image Preview Overlay -->
+<div id="imagePreviewOverlay" class="fixed inset-0 bg-black bg-opacity-90 z-50 hidden flex items-center justify-center">
+		<div
+			class="relative max-w-6xl max-h-full p-4">
+        <!-- Close Button -->
+			<button onclick="closeImagePreview()" class="absolute top-4 right-4 text-white hover:text-gray-300 transition-all duration-300 z-10 bg-black bg-opacity-70 hover:bg-opacity-90 rounded-full p-2">
+				<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+        
+        <!-- Navigation Buttons -->
+			<button onclick="previousImage()" class="absolute left-4 top-1/2 transform -translate-y-1/2 text-white hover:text-gray-300 transition-all duration-300 z-10 bg-black bg-opacity-70 hover:bg-opacity-90 rounded-full p-3">
+				<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+            </svg>
+        </button>
+        
+			<button onclick="nextImage()" class="absolute right-4 top-1/2 transform -translate-y-1/2 text-white hover:text-gray-300 transition-all duration-300 z-10 bg-black bg-opacity-70 hover:bg-opacity-90 rounded-full p-3">
+				<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+            </svg>
+        </button>
+        
+			<!-- Preview Image Container -->
+			<div class="relative bg-white rounded-lg p-4">
+				<img
+				id="previewImage" src="" alt="" class="max-w-full max-h-full object-contain rounded-lg" style="max-height: 80vh; background: white;">
+
+				<!-- Image Loading Spinner -->
+				<div id="imageLoadingSpinner" class="absolute inset-0 flex items-center justify-center hidden">
+					<div class="animate-spin rounded-full h-12 w-12 border-b-2 border-gray-600"></div>
+				</div>
+			</div>
+
+			<!-- Image Title -->
+			<div class="absolute top-4 left-4 text-white bg-black bg-opacity-70 px-3 py-1 rounded text-sm">
+				<span id="imageTitle">JOSTERA Watch</span>
+			</div>
+
+			<!-- Thumbnail Strip -->
+			<div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
+				<div class="flex space-x-2 bg-black bg-opacity-70 rounded-full p-2">
+					<div class="w-10 h-10 rounded overflow-hidden cursor-pointer border-2 border-white opacity-70 hover:opacity-100 transition-opacity duration-300" onclick="goToImage(0)">
+						<img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/6312302f2_JOSTERA4K.png" alt="Thumbnail 1" class="w-full h-full object-cover bg-white">
+					</div>
+					<div class="w-10 h-10 rounded overflow-hidden cursor-pointer border-2 border-transparent hover:border-white hover:opacity-100 transition-all duration-300" onclick="goToImage(1)">
+						<img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/abbf6dfec_JOSTERADIAL4K.png" alt="Thumbnail 2" class="w-full h-full object-cover bg-white">
+					</div>
+					<div class="w-10 h-10 rounded overflow-hidden cursor-pointer border-2 border-transparent hover:border-white hover:opacity-100 transition-all duration-300" onclick="goToImage(2)">
+						<img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/2e1310550_Gemini_Generated_Image_6et1sb6et1sb6et1.png" alt="Thumbnail 3" class="w-full h-full object-cover bg-white">
+					</div>
+					<div class="w-10 h-10 rounded overflow-hidden cursor-pointer border-2 border-transparent hover:border-white hover:opacity-100 transition-all duration-300" onclick="goToImage(3)">
+						<img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c7c580a68528d105bb1316/ff58486bf_Gemini_Generated_Image_phg9llphg9llphg9.png" alt="Thumbnail 4" class="w-full h-full object-cover bg-white">
+					</div>
+				</div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block head %}
+	<style>
+		/* Enhanced image gallery animations */
+		.image-gallery-transition {
+			transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+		}
+
+		.thumbnail-hover-effect {
+			transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+		}
+
+		.thumbnail-hover-effect:hover {
+			transform: translateY(-2px);
+			box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+		}
+
+		.main-image-container {
+			background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+		}
+
+		.catalog-image-overlay {
+			background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.1) 50%, rgba(0, 0, 0, 0.7) 100%);
+		}
+
+		/* Smooth zoom effect */
+		.zoom-on-hover {
+			transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+		}
+
+		.zoom-on-hover:hover {
+			transform: scale(1.05);
+		}
+
+		/* Loading animation */
+		@keyframes pulse {
+			0,
+			100% {
+				opacity: 1;
+			}
+			50% {
+				opacity: 0.5;
+			}
+		}
+
+		.loading-pulse {
+			animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+		}
+
+		/* Backdrop blur support */
+		.backdrop-blur-sm {
+			backdrop-filter: blur(4px);
+			-webkit-backdrop-filter: blur(4px);
+		}
+
+		/* Force image display */
+		#mainImage {
+			background-color: white !important;
+			opacity: 1 !important;
+			visibility: visible !important;
+		}
+
+		/* Ensure image container is visible */
+		.aspect-square {
+			background-color: white !important;
+		}
+		
+		/* Size button animations */
+		.size-btn {
+			transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+		}
+		
+		.size-btn:hover {
+			transform: scale(1.05);
+		}
+		
+		.size-btn:active {
+			transform: scale(0.95);
+		}
+		
+		/* Add to cart button states */
+		#addToCartBtn:disabled {
+			opacity: 0.6;
+		}
+		
+		#addToCartBtn:not(:disabled):hover {
+			transform: translateY(-1px);
+			box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+		}
+	</style>
+{% endblock %}
+
+{% block scripts %}
+<script>
+// Image gallery data
+const imageGallery = [
+    {
+        src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/6312302f2_JOSTERA4K.png',
+        alt: 'JOSTERA Watch - High Quality Product Shot'
+}, {
+        src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/abbf6dfec_JOSTERADIAL4K.png',
+        alt: 'JOSTERA Watch - Dial View'
+}, {
+        src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c81eeb6987f49ce2d3edb7/2e1310550_Gemini_Generated_Image_6et1sb6et1sb6et1.png',
+        alt: 'Model wearing JOSTERA watch'
+}, {
+        src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68c7c580a68528d105bb1316/ff58486bf_Gemini_Generated_Image_phg9llphg9llphg9.png',
+        alt: 'JOSTERA Watch - Product Shot'
+    }
+];
+
+let currentImageIndex = 0;
+let selectedSize = 14; // Default to first size
+
+function changeMainImage(src, alt) {
+    const mainImage = document.getElementById('mainImage');
+    if (mainImage) {
+        mainImage.src = src;
+        mainImage.alt = alt;
+        
+        // Update current image index
+        currentImageIndex = imageGallery.findIndex(img => img.src === src);
+    }
+}
+
+function openImagePreview() {
+    const overlay = document.getElementById('imagePreviewOverlay');
+    const previewImage = document.getElementById('previewImage');
+    const mainImage = document.getElementById('mainImage');
+    
+    if (overlay && previewImage && mainImage) {
+        previewImage.src = mainImage.src;
+        previewImage.alt = mainImage.alt;
+        updateImageCounter();
+        overlay.classList.remove('hidden');
+        document.body.style.overflow = 'hidden'; // Prevent background scrolling
+    }
+}
+
+function closeImagePreview() {
+    const overlay = document.getElementById('imagePreviewOverlay');
+    if (overlay) {
+        overlay.classList.add('hidden');
+        document.body.style.overflow = 'auto'; // Restore scrolling
+    }
+}
+
+function previousImage() {
+    currentImageIndex = (currentImageIndex - 1 + imageGallery.length) % imageGallery.length;
+    updatePreviewImage();
+    updateMainImage();
+}
+
+function nextImage() {
+    currentImageIndex = (currentImageIndex + 1) % imageGallery.length;
+    updatePreviewImage();
+    updateMainImage();
+}
+
+function updatePreviewImage() {
+    const previewImage = document.getElementById('previewImage');
+const imageTitle = document.getElementById('imageTitle');
+
+    if (previewImage) {
+showImageLoading();
+
+// Create a new image to preload
+const img = new Image();
+img.onload = function () {
+        previewImage.src = imageGallery[currentImageIndex].src;
+        previewImage.alt = imageGallery[currentImageIndex].alt;
+hideImageLoading();
+};
+img.src = imageGallery[currentImageIndex].src;
+
+// Update image title
+if (imageTitle) {
+imageTitle.textContent = imageGallery[currentImageIndex].alt;
+}
+
+        updateImageCounter();
+    }
+}
+
+function updateMainImage() {
+    const mainImage = document.getElementById('mainImage');
+    if (mainImage) {
+        mainImage.src = imageGallery[currentImageIndex].src;
+        mainImage.alt = imageGallery[currentImageIndex].alt;
+        
+        // Update thumbnail selection
+        updateThumbnailSelection();
+    }
+}
+
+function updateImageCounter() { // Update thumbnail selection in overlay
+const overlayThumbnails = document.querySelectorAll('#imagePreviewOverlay .w-12.h-12');
+overlayThumbnails.forEach((thumb, index) => {
+thumb.classList.remove('border-white', 'opacity-50');
+thumb.classList.add('border-transparent', 'opacity-100');
+if (index === currentImageIndex) {
+thumb.classList.remove('border-transparent', 'opacity-100');
+thumb.classList.add('border-white', 'opacity-50');
+}
+});
+}
+
+function updateThumbnailSelection() {
+    const thumbnails = document.querySelectorAll('.cursor-pointer');
+    thumbnails.forEach((thumb, index) => {
+thumb.classList.remove('ring-2', 'ring-black', 'border-black');
+thumb.classList.add('border-transparent');
+        if (index === currentImageIndex) {
+thumb.classList.remove('border-transparent');
+thumb.classList.add('border-black');
+        }
+    });
+}
+
+function goToImage(index) {
+currentImageIndex = index;
+updatePreviewImage();
+updateMainImage();
+}
+
+function showImageLoading() {
+const spinner = document.getElementById('imageLoadingSpinner');
+if (spinner) {
+spinner.classList.remove('hidden');
+}
+}
+
+function hideImageLoading() {
+const spinner = document.getElementById('imageLoadingSpinner');
+if (spinner) {
+spinner.classList.add('hidden');
+}
+}
+
+// Size selection functionality
+function selectSize(size) {
+selectedSize = size;
+updateSizeButtons();
+updateAddToCartButton();
+}
+
+function updateSizeButtons() {
+const sizeButtons = document.querySelectorAll('.size-btn');
+sizeButtons.forEach(button => {
+const buttonSize = parseInt(button.getAttribute('data-size'));
+if (buttonSize === selectedSize) {
+// Selected state
+button.classList.remove('bg-white', 'text-gray-700', 'border-gray-300', 'hover:border-gray-400');
+button.classList.add('bg-black', 'text-white', 'border-black');
+} else {
+// Unselected state
+button.classList.remove('bg-black', 'text-white', 'border-black');
+button.classList.add('bg-white', 'text-gray-700', 'border-gray-300', 'hover:border-gray-400');
+}
+});
+}
+
+function updateAddToCartButton() {
+const addToCartBtn = document.getElementById('addToCartBtn');
+if (addToCartBtn) {
+if (selectedSize) {
+// Enable button
+addToCartBtn.disabled = false;
+addToCartBtn.classList.remove('bg-gray-400', 'cursor-not-allowed');
+addToCartBtn.classList.add('bg-black', 'hover:bg-gray-800', 'cursor-pointer');
+addToCartBtn.textContent = `ADD TO CART - SIZE ${selectedSize}`;
+} else {
+// Disable button
+addToCartBtn.disabled = true;
+addToCartBtn.classList.remove('bg-black', 'hover:bg-gray-800', 'cursor-pointer');
+addToCartBtn.classList.add('bg-gray-400', 'cursor-not-allowed');
+addToCartBtn.textContent = 'CHOOSE YOUR SIZE';
+}
+}
+}
+
+function addToCart() {
+if (selectedSize) {
+// Here you would typically send the data to your backend
+console.log(`Adding to cart: JOSTERA Watch, Size ${selectedSize}`);
+alert(`JOSTERA Watch (Size ${selectedSize}) added to cart!`);
+// You could redirect to cart page or show a success message
+} else {
+alert('Please select a size first');
+}
+}
+
+// Add click effects to thumbnails
+document.addEventListener('DOMContentLoaded', function () { // Force load the main image
+const mainImage = document.getElementById('mainImage');
+if (mainImage) {
+console.log('Main image element found, forcing reload...');
+mainImage.style.display = 'block';
+mainImage.style.opacity = '1';
+mainImage.style.visibility = 'visible';
+mainImage.style.background = 'white';
+}
+
+// Initialize size selection
+updateSizeButtons();
+updateAddToCartButton();
+
+    const thumbnails = document.querySelectorAll('.cursor-pointer');
+    thumbnails.forEach((thumb, index) => {
+thumb.addEventListener('click', function () {
+            currentImageIndex = index;
+            updateThumbnailSelection();
+        });
+    });
+    
+    // Set first thumbnail as active by default
+    if (thumbnails.length > 0) {
+        thumbnails[0].classList.add('ring-2', 'ring-black');
+    }
+    
+    // Close overlay when clicking outside the image
+    const overlay = document.getElementById('imagePreviewOverlay');
+    if (overlay) {
+overlay.addEventListener('click', function (e) {
+            if (e.target === overlay) {
+                closeImagePreview();
+            }
+        });
+    }
+    
+    // Keyboard navigation
+document.addEventListener('keydown', function (e) {
+        const overlay = document.getElementById('imagePreviewOverlay');
+if (! overlay.classList.contains('hidden')) {
+            if (e.key === 'Escape') {
+                closeImagePreview();
+            } else if (e.key === 'ArrowLeft') {
+                previousImage();
+            } else if (e.key === 'ArrowRight') {
+                nextImage();
+            }
+        }
+    });
+});
+</script>
+{% endblock %}

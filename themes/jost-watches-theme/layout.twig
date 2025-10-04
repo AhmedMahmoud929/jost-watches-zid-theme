@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ store.name }}{% endblock %}</title>
+    <meta name="description" content="{% block description %}{{ store.description }}{% endblock %}">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="https://base44.com/logo_v2.svg">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ assetUrl('index-BaqAF_lY.css') }}">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Additional head content -->
+    {% block head %}{% endblock %}
+</head>
+<body class="min-h-screen bg-gray-100">
+    <!-- Header -->
+    {% include 'header.twig' %}
+    
+    <!-- Main Content -->
+    <main class="flex-1">
+        {% block content %}{% endblock %}
+    </main>
+    
+    <!-- Footer -->
+    {% include 'footer.twig' %}
+    
+    <!-- JavaScript -->
+    <script src="{{ assetUrl('index-YFHSlrvc.js') }}"></script>
+    <script src="{{ assetUrl('cart-utils.js') }}"></script>
+    <script src="{{ assetUrl('cart-manager.js') }}"></script>
+    
+    <!-- Additional scripts -->
+    {% block scripts %}{% endblock %}
+</body>
+</html>
+

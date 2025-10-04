@@ -1,0 +1,97 @@
+{% extends 'layout.twig' %}
+
+{% block title %}JOST WATCHES - {{ parent() }}{% endblock %}
+
+{% block content %}
+<div class="bg-black">
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Video -->
+        <div class="absolute top-0 left-0 w-full h-full z-0">
+            <iframe src="https://player.vimeo.com/video/1119069737?badge=0&autoplay=1&loop=1&muted=1&background=1"
+                    title="JOSTERA Watch Background Video"
+                    frameborder="0"
+                    allow="autoplay; fullscreen; picture-in-picture"
+                    allowfullscreen
+                    class="absolute top-1/2 left-1/2 w-screen h-screen min-w-full min-h-full transform -translate-x-1/2 -translate-y-1/2">
+            </iframe>
+            <div class="absolute top-0 left-0 w-full h-full bg-black opacity-50 z-10"></div>
+        </div>
+        
+        <!-- Content -->
+        <div class="relative z-20 text-center text-white px-4 sm:px-6 lg:px-8 h-full flex flex-col justify-center">
+            <div class="mb-40 flex-1 flex flex-col justify-center">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-wider mb-4">
+                    JOST
+                </h1>
+                <p class="text-gray-300 text-lg md:text-xl tracking-wide">
+                    WATCHES
+                </p>
+                <div class="w-24 h-0.5 bg-white mx-auto mb-8"></div>
+                <p class="text-center mx-auto text-base font-bold no-underline normal-case max-w-md">
+                    minutes with elegance
+                </p>
+                <p class="text-gray-300 mx-1 my-8 max-w-md">
+                    Watch designed with elegance in mind
+                </p>
+            </div>
+            
+            <div class="pb-16">
+                <a href="/products">
+                    <button class="text-white border-white bg-transparent mx-1 my-1 px-10 py-4 h-auto text-lg font-medium group inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md tracking-wider hover:bg-white hover:text-black transition-all duration-300 border">
+                        DISCOVER JOSTERA
+                        <svg class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="bg-gray-100 py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold tracking-wider mb-6">
+                    CRAFTED FOR EXCELLENCE
+                </h2>
+                <div class="w-24 h-0.5 bg-black mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 tracking-wide">PREMIUM DIAMONDS</h3>
+                    <p class="text-gray-600">Over 50 pure diamonds with SI1-VS clarity, each carefully selected for maximum brilliance and luxury.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 tracking-wide">JAPANESE PRECISION</h3>
+                    <p class="text-gray-600">Miyota 2025 Japanese Quartz movement ensures reliable timekeeping with exceptional accuracy.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 tracking-wide">5-YEAR WARRANTY</h3>
+                    <p class="text-gray-600">Comprehensive warranty coverage ensures your investment is protected with premium service support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
